@@ -19,13 +19,20 @@ p {
     color: #f7ecf3;
 }
 
+.underline { 
+    text-decoration: underline;
+}
+
 img {
   display: block;
   margin-left: auto;
   margin-right: auto;
 }
 a {
+    border: solid;
+    background-color: #5f0986;
+    padding: 5px;
     font-family: 'Times New Roman', Times, serif;
-    color: #f7ecf3;
+    color: #e6d303;
     text-decoration: none;
 }
